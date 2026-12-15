@@ -7,7 +7,7 @@ title: "Morse Code Translator: Privacy Policy"
   <h1>Privacy Policy</h1>
   <p class="updated">Last updated: 21 October 2026</p>
 
-  <p>Morse Code Translator: SOS (“the app”) is developed by Whizbang Apps (“we”, “us”). The app is free and shows a banner ad. A one-time purchase, Pro, removes the ads and unlocks extra lessons. This policy explains what the app stores, what it accesses, and the third-party services it uses.</p>
+  <p>Morse Code Translator: SOS (“the app”) is developed by Whizbang Apps (“we”, “us”). The app is free and shows a banner ad. A one-time purchase, Pro, removes the ads and unlocks extra Koch lessons and the camera decoder. This policy explains what the app stores, what it accesses, and the third-party services it uses.</p>
 
   <h2>What We Store</h2>
 
